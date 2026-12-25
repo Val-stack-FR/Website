@@ -1,5 +1,32 @@
 [
   {
+    "slug": "who-owns-the-time-ai-saves",
+    "num": "13",
+    "title": "Who Owns the Time AI Saves?",
+    "date": "2026-12-25",
+    "tags": [
+      "AI",
+      "change management",
+      "strategy"
+    ],
+    "readTime": "28 min",
+    "description": "AI does save time, but most studies see that time flow back into work: who keeps it depends on what the organisation counts, rewards and coordinates.",
+    "related": [
+      {
+        "type": "essay",
+        "slug": "the-human-bottleneck"
+      },
+      {
+        "type": "essay",
+        "slug": "all-the-unwritten-processes"
+      },
+      {
+        "type": "essay",
+        "slug": "the-ghost-competence"
+      }
+    ]
+  },
+  {
     "slug": "the-hand-that-sorts-the-cards",
     "num": "12",
     "title": "The Hand That Sorts the Cards",
