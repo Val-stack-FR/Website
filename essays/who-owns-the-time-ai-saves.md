@@ -22,24 +22,24 @@ Quelles sont ces tâches nouvelles ? La plus fréquente est la production de con
 <figcaption class="essay-figure-title">Figure 1. Les tâches nouvelles que l’IA a fait naître au Danemark</figcaption>
 <svg class="essay-chart" viewBox="0 0 640 176" role="img" aria-labelledby="fig-taches-desc">
 <desc id="fig-taches-desc">Figure 1. Les tâches nouvelles que l’IA a fait naître au Danemark : Produire du contenu avec l’IA, ≈ 42 %; Contrôler ce que l’IA produit, ≈ 35 %; Intégrer l’IA dans le travail, ≈ 26 %</desc>
-<line class="chart-axis" x1="250.0" y1="10" x2="250.0" y2="148"/>
+<line class="chart-axis" x1="260.0" y1="10" x2="260.0" y2="148"/>
 <g class="chart-row"><title>Chercher des idées, rédiger des premiers jets, analyser des données : environ 42 % des tâches nouvelles</title>
 <rect class="chart-hit" x="0" y="16" width="640" height="44"/>
-<text class="chart-label" x="238" y="38.0" text-anchor="end" dominant-baseline="middle">Produire du contenu avec l’IA</text>
-<rect class="chart-bar chart-bar--main" x="250.0" y="28.0" width="252.0" height="20" rx="3"/>
-<text class="chart-value" x="510.0" y="38.0" text-anchor="start" dominant-baseline="middle">≈ 42 %</text>
+<text class="chart-label" x="248" y="38.0" text-anchor="end" dominant-baseline="middle">Produire du contenu avec l’IA</text>
+<rect class="chart-bar chart-bar--main" x="260.0" y="28.0" width="243.6" height="20" rx="3"/>
+<text class="chart-value" x="511.6" y="38.0" text-anchor="start" dominant-baseline="middle">≈ 42 %</text>
 </g>
 <g class="chart-row"><title>Relire les résultats et vérifier le respect des règles : environ 35 % des tâches nouvelles</title>
 <rect class="chart-hit" x="0" y="60" width="640" height="44"/>
-<text class="chart-label" x="238" y="82.0" text-anchor="end" dominant-baseline="middle">Contrôler ce que l’IA produit</text>
-<rect class="chart-bar chart-bar--main" x="250.0" y="72.0" width="210.0" height="20" rx="3"/>
-<text class="chart-value" x="468.0" y="82.0" text-anchor="start" dominant-baseline="middle">≈ 35 %</text>
+<text class="chart-label" x="248" y="82.0" text-anchor="end" dominant-baseline="middle">Contrôler ce que l’IA produit</text>
+<rect class="chart-bar chart-bar--main" x="260.0" y="72.0" width="203.0" height="20" rx="3"/>
+<text class="chart-value" x="471.0" y="82.0" text-anchor="start" dominant-baseline="middle">≈ 35 %</text>
 </g>
 <g class="chart-row"><title>Écrire des consignes, adapter les façons de faire, régler les outils : environ 26 % des tâches nouvelles</title>
 <rect class="chart-hit" x="0" y="104" width="640" height="44"/>
-<text class="chart-label" x="238" y="126.0" text-anchor="end" dominant-baseline="middle">Intégrer l’IA dans le travail</text>
-<rect class="chart-bar chart-bar--main" x="250.0" y="116.0" width="156.0" height="20" rx="3"/>
-<text class="chart-value" x="414.0" y="126.0" text-anchor="start" dominant-baseline="middle">≈ 26 %</text>
+<text class="chart-label" x="248" y="126.0" text-anchor="end" dominant-baseline="middle">Intégrer l’IA dans le travail</text>
+<rect class="chart-bar chart-bar--main" x="260.0" y="116.0" width="150.8" height="20" rx="3"/>
+<text class="chart-value" x="418.8" y="126.0" text-anchor="start" dominant-baseline="middle">≈ 26 %</text>
 </g>
 </svg>
 <figcaption class="essay-figure-caption">Part de chaque type parmi les tâches nouvelles déclarées par les utilisateurs. Valeurs arrondies ; une même tâche peut relever de plusieurs types. Source : Humlum et Vestergaard, version révisée présentée en 2026<span class="fn">[2]</span>.</figcaption>
@@ -60,38 +60,36 @@ C’est là que se trouve le vrai problème pour une entreprise. Elle attend de 
 <figure class="essay-figure" id="fig-copilot">
 <figcaption class="essay-figure-title">Figure 2. Ce que l’assistant a changé, en heures par semaine</figcaption>
 <svg class="essay-chart" viewBox="0 0 640 226" role="img" aria-labelledby="fig-copilot-desc">
-<desc id="fig-copilot-desc">Figure 2. Ce que l’assistant a changé, en heures par semaine : Temps sur les courriels, −1 h 24; Travail hors horaires, −15 min; Temps en réunion, ≈ 0; Temps sur les documents, ≈ 0 (+8 min, non significatif)</desc>
-<text class="chart-tick" x="261.4" y="210" text-anchor="middle">−1,5 h</text>
-<text class="chart-tick" x="318.6" y="210" text-anchor="middle">−1 h</text>
-<text class="chart-tick" x="375.8" y="210" text-anchor="middle">−0,5 h</text>
-<text class="chart-tick" x="433.0" y="210" text-anchor="middle">0</text>
-<text class="chart-tick" x="490.2" y="210" text-anchor="middle">+0,5 h</text>
-<text class="chart-tick" x="547.4" y="210" text-anchor="middle">+1 h</text>
-<text class="chart-tick" x="604.6" y="210" text-anchor="middle">+1,5 h</text>
-<line class="chart-axis" x1="433.0" y1="10" x2="433.0" y2="192"/>
+<desc id="fig-copilot-desc">Figure 2. Ce que l’assistant a changé, en heures par semaine : Temps sur les courriels, −1 h 24; Travail hors horaires, −15 min; Temps en réunion, ≈ 0; Temps sur les documents, ≈ 0</desc>
+<text class="chart-tick" x="260.2" y="210" text-anchor="middle">−1,5 h</text>
+<text class="chart-tick" x="311.1" y="210" text-anchor="middle">−1 h</text>
+<text class="chart-tick" x="362.0" y="210" text-anchor="middle">−0,5 h</text>
+<text class="chart-tick" x="412.9" y="210" text-anchor="middle">0</text>
+<text class="chart-tick" x="463.8" y="210" text-anchor="middle">+0,5 h</text>
+<line class="chart-axis" x1="412.9" y1="10" x2="412.9" y2="192"/>
 <g class="chart-row"><title>Courriels : environ 1,4 heure de moins par semaine (−12 %)</title>
 <rect class="chart-hit" x="0" y="16" width="640" height="44"/>
 <text class="chart-label" x="238" y="38.0" text-anchor="end" dominant-baseline="middle">Temps sur les courriels</text>
-<rect class="chart-bar chart-bar--less" x="272.9" y="28.0" width="160.1" height="20" rx="3"/>
-<text class="chart-value chart-value--inside" x="280.9" y="38.0" text-anchor="start" dominant-baseline="middle">−1 h 24</text>
+<rect class="chart-bar chart-bar--less" x="270.4" y="28.0" width="142.5" height="20" rx="3"/>
+<text class="chart-value" x="636" y="38.0" text-anchor="end" dominant-baseline="middle">−1 h 24</text>
 </g>
 <g class="chart-row"><title>Hors horaires habituels : environ 0,25 heure de moins par semaine (−9 %)</title>
 <rect class="chart-hit" x="0" y="60" width="640" height="44"/>
 <text class="chart-label" x="238" y="82.0" text-anchor="end" dominant-baseline="middle">Travail hors horaires</text>
-<rect class="chart-bar chart-bar--less" x="404.4" y="72.0" width="28.6" height="20" rx="3"/>
-<text class="chart-value" x="441.0" y="82.0" text-anchor="start" dominant-baseline="middle">−15 min</text>
+<rect class="chart-bar chart-bar--less" x="387.5" y="72.0" width="25.5" height="20" rx="3"/>
+<text class="chart-value" x="636" y="82.0" text-anchor="end" dominant-baseline="middle">−15 min</text>
 </g>
 <g class="chart-row"><title>Réunions : aucun changement significatif</title>
 <rect class="chart-hit" x="0" y="104" width="640" height="44"/>
 <text class="chart-label" x="238" y="126.0" text-anchor="end" dominant-baseline="middle">Temps en réunion</text>
-<rect class="chart-bar chart-bar--neutral" x="433.0" y="116.0" width="11.4" height="20" rx="3"/>
-<text class="chart-value" x="452.4" y="126.0" text-anchor="start" dominant-baseline="middle">≈ 0</text>
+<rect class="chart-bar chart-bar--neutral" x="412.9" y="116.0" width="2.0" height="20" rx="3"/>
+<text class="chart-value" x="636" y="126.0" text-anchor="end" dominant-baseline="middle">≈ 0</text>
 </g>
 <g class="chart-row"><title>Documents : +0,14 heure, non significatif</title>
 <rect class="chart-hit" x="0" y="148" width="640" height="44"/>
 <text class="chart-label" x="238" y="170.0" text-anchor="end" dominant-baseline="middle">Temps sur les documents</text>
-<rect class="chart-bar chart-bar--neutral" x="433.0" y="160.0" width="16.0" height="20" rx="3"/>
-<text class="chart-value" x="457.0" y="170.0" text-anchor="start" dominant-baseline="middle">≈ 0 (+8 min, non significatif)</text>
+<rect class="chart-bar chart-bar--neutral" x="412.9" y="160.0" width="14.3" height="20" rx="3"/>
+<text class="chart-value" x="636" y="170.0" text-anchor="end" dominant-baseline="middle">≈ 0</text>
 </g>
 </svg>
 <figcaption class="essay-figure-caption">Écart moyen entre les salariés qui avaient l’assistant et les autres, sur six mois. Les écarts sur les réunions et les documents ne sont pas statistiquement significatifs. Source : Dillon et al.<span class="fn">[3]</span>, pp. 2 et 6.</figcaption>
@@ -184,30 +182,30 @@ Seize personnes, c'est très peu. Ces développeurs connaissaient parfaitement l
 <figure class="essay-figure" id="fig-metr">
 <figcaption class="essay-figure-title">Figure 3. Plus rapides en apparence, plus lents en réalité</figcaption>
 <svg class="essay-chart" viewBox="0 0 640 182" role="img" aria-labelledby="fig-metr-desc">
-<desc id="fig-metr-desc">Figure 3. Plus rapides en apparence, plus lents en réalité : Gain attendu avant de commencer, 24 % plus rapide; Gain ressenti après coup, 20 % plus rapide; Temps mesuré, 19 % plus lent</desc>
+<desc id="fig-metr-desc">Figure 3. Plus rapides en apparence, plus lents en réalité : Gain attendu avant, 24 % plus rapide; Gain ressenti après coup, 20 % plus rapide; Temps mesuré, 19 % plus lent</desc>
 <text class="chart-tick" x="250.0" y="166" text-anchor="middle">−30 %</text>
-<text class="chart-tick" x="341.5" y="166" text-anchor="middle">−15 %</text>
-<text class="chart-tick" x="433.0" y="166" text-anchor="middle">0</text>
-<text class="chart-tick" x="524.5" y="166" text-anchor="middle">+15 %</text>
-<text class="chart-tick" x="616.0" y="166" text-anchor="middle">+30 %</text>
-<line class="chart-axis" x1="433.0" y1="10" x2="433.0" y2="148"/>
+<text class="chart-tick" x="306.0" y="166" text-anchor="middle">−15 %</text>
+<text class="chart-tick" x="362.0" y="166" text-anchor="middle">0</text>
+<text class="chart-tick" x="418.0" y="166" text-anchor="middle">+15 %</text>
+<text class="chart-tick" x="474.0" y="166" text-anchor="middle">+30 %</text>
+<line class="chart-axis" x1="362.0" y1="10" x2="362.0" y2="148"/>
 <g class="chart-row"><title>Avant l’étude, les développeurs pensaient aller 24 % plus vite avec l’IA</title>
 <rect class="chart-hit" x="0" y="16" width="640" height="44"/>
-<text class="chart-label" x="238" y="38.0" text-anchor="end" dominant-baseline="middle">Gain attendu avant de commencer</text>
-<rect class="chart-bar chart-bar--less" x="286.6" y="28.0" width="146.4" height="20" rx="3"/>
-<text class="chart-value chart-value--inside" x="294.6" y="38.0" text-anchor="start" dominant-baseline="middle">24 % plus rapide</text>
+<text class="chart-label" x="238" y="38.0" text-anchor="end" dominant-baseline="middle">Gain attendu avant</text>
+<rect class="chart-bar chart-bar--less" x="272.4" y="28.0" width="89.6" height="20" rx="3"/>
+<text class="chart-value" x="636" y="38.0" text-anchor="end" dominant-baseline="middle">24 % plus rapide</text>
 </g>
 <g class="chart-row"><title>Après l’étude, ils pensaient avoir été 20 % plus rapides</title>
 <rect class="chart-hit" x="0" y="60" width="640" height="44"/>
 <text class="chart-label" x="238" y="82.0" text-anchor="end" dominant-baseline="middle">Gain ressenti après coup</text>
-<rect class="chart-bar chart-bar--less" x="311.0" y="72.0" width="122.0" height="20" rx="3"/>
-<text class="chart-value chart-value--inside" x="319.0" y="82.0" text-anchor="start" dominant-baseline="middle">20 % plus rapide</text>
+<rect class="chart-bar chart-bar--less" x="287.3" y="72.0" width="74.7" height="20" rx="3"/>
+<text class="chart-value" x="636" y="82.0" text-anchor="end" dominant-baseline="middle">20 % plus rapide</text>
 </g>
 <g class="chart-row"><title>Mesure réelle : les tâches avec IA ont pris 19 % de temps en plus</title>
 <rect class="chart-hit" x="0" y="104" width="640" height="44"/>
 <text class="chart-label" x="238" y="126.0" text-anchor="end" dominant-baseline="middle">Temps mesuré</text>
-<rect class="chart-bar chart-bar--more" x="433.0" y="116.0" width="115.9" height="20" rx="3"/>
-<text class="chart-value" x="556.9" y="126.0" text-anchor="start" dominant-baseline="middle">19 % plus lent</text>
+<rect class="chart-bar chart-bar--more" x="362.0" y="116.0" width="70.9" height="20" rx="3"/>
+<text class="chart-value" x="636" y="126.0" text-anchor="end" dominant-baseline="middle">19 % plus lent</text>
 </g>
 </svg>
 <figcaption class="essay-figure-caption">Seize développeurs expérimentés, 246 tâches tirées au sort avec ou sans IA, entre février et juin 2025. Un suivi de 2026, plus large mais biaisé, ne trouve plus ce ralentissement. Sources : Becker et al.<span class="fn">[19]</span> ; METR<span class="fn">[20]</span>.</figcaption>
@@ -234,19 +232,19 @@ Une grande enquête européenne confirme cette séparation à plus grande échel
 <figure class="essay-figure" id="fig-europe">
 <figcaption class="essay-figure-title">Figure 4. Deux visages du travail numérique en Europe</figcaption>
 <svg class="essay-chart" viewBox="0 0 640 132" role="img" aria-labelledby="fig-europe-desc">
-<desc id="fig-europe-desc">Figure 4. Deux visages du travail numérique en Europe : Contrôle numérique fort, sans contrepartie, 58,6 %; IA avec autonomie, salaire plus élevé, 3,7 %</desc>
-<line class="chart-axis" x1="250.0" y1="10" x2="250.0" y2="104"/>
+<desc id="fig-europe-desc">Figure 4. Deux visages du travail numérique en Europe : Contrôle fort, sans contrepartie, 58,6 %; IA et autonomie, mieux payés, 3,7 %</desc>
+<line class="chart-axis" x1="260.0" y1="10" x2="260.0" y2="104"/>
 <g class="chart-row"><title>58,6 % des salariés : contrôle numérique fort, moins d’autonomie, travail plus intense, pas de compensation salariale</title>
 <rect class="chart-hit" x="0" y="16" width="640" height="44"/>
-<text class="chart-label" x="238" y="38.0" text-anchor="end" dominant-baseline="middle">Contrôle numérique fort, sans contrepartie</text>
-<rect class="chart-bar chart-bar--more" x="250.0" y="28.0" width="270.5" height="20" rx="3"/>
-<text class="chart-value" x="528.5" y="38.0" text-anchor="start" dominant-baseline="middle">58,6 %</text>
+<text class="chart-label" x="248" y="38.0" text-anchor="end" dominant-baseline="middle">Contrôle fort, sans contrepartie</text>
+<rect class="chart-bar chart-bar--more" x="260.0" y="28.0" width="261.4" height="20" rx="3"/>
+<text class="chart-value" x="529.4" y="38.0" text-anchor="start" dominant-baseline="middle">58,6 %</text>
 </g>
 <g class="chart-row"><title>3,7 % des salariés : usage de l’IA avec autonomie, environ 21 points au-dessus du salaire médian</title>
 <rect class="chart-hit" x="0" y="60" width="640" height="44"/>
-<text class="chart-label" x="238" y="82.0" text-anchor="end" dominant-baseline="middle">IA avec autonomie, salaire plus élevé</text>
-<rect class="chart-bar chart-bar--main" x="250.0" y="72.0" width="17.1" height="20" rx="3"/>
-<text class="chart-value" x="275.1" y="82.0" text-anchor="start" dominant-baseline="middle">3,7 %</text>
+<text class="chart-label" x="248" y="82.0" text-anchor="end" dominant-baseline="middle">IA et autonomie, mieux payés</text>
+<rect class="chart-bar chart-bar--main" x="260.0" y="72.0" width="16.5" height="20" rx="3"/>
+<text class="chart-value" x="284.5" y="82.0" text-anchor="start" dominant-baseline="middle">3,7 %</text>
 </g>
 </svg>
 <figcaption class="essay-figure-caption">Part des salariés de l’Union européenne dans chacun des deux groupes extrêmes de la typologie (plus de 50 000 salariés, 27 pays). Enquête faite à un seul moment : elle ne montre pas de lien de cause. Source : Lee<span class="fn">[22]</span>, pp. 8–10.</figcaption>
