@@ -339,3 +339,64 @@ body { opacity: 1; }
   text-transform: uppercase;
   letter-spacing: 0.1em;
 }
+
+/* ── Essay figures (static SVG charts) ──────────────────── */
+.essay-figure {
+  margin: 44px 0;
+  padding: 24px 0 20px;
+  border-top: 1px solid var(--border-solid);
+  border-bottom: 1px solid var(--border);
+}
+.essay-figure-title {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+.essay-figure-caption {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+.essay-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.essay-chart .chart-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  fill: var(--text);
+}
+.essay-chart .chart-value {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  fill: var(--text);
+}
+.essay-chart .chart-value--inside { fill: #ffffff; }
+.essay-chart .chart-tick {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  fill: var(--text-muted);
+}
+.essay-chart .chart-axis {
+  stroke: var(--border-solid);
+  stroke-width: 1;
+}
+.essay-chart .chart-hit { fill: transparent; }
+.essay-chart .chart-row:hover .chart-hit { fill: var(--accent-fill); }
+.essay-chart .chart-bar--main,
+.essay-chart .chart-bar--less { fill: #1f8a55; }
+.essay-chart .chart-bar--more { fill: #7a4fb0; }
+.essay-chart .chart-bar--neutral { fill: rgba(13,26,15,0.35); }
+
+@media (max-width: 640px) {
+  .essay-chart .chart-label,
+  .essay-chart .chart-value { font-size: 14px; }
+}

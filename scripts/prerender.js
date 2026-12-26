@@ -49,6 +49,10 @@ const research = JSON.parse(readFileSync(path.join(ROOT, 'research/index.json'),
 // descriptions below are editorial translations of the English registry
 // metadata; the article bodies remain the authored French source files.
 const FRENCH_ESSAY_META = {
+  'who-owns-the-time-ai-saves': {
+    title: 'À qui appartient le temps gagné ?',
+    description: 'L’IA fait bien gagner du temps, mais la plupart des études le voient repartir dans le travail : qui le garde dépend de ce que l’organisation compte, récompense et coordonne.'
+  },
   'all-the-unwritten-processes': {
     title: 'Tous les processus non écrits',
     description: 'Toute feuille de route agentique commence par un travail qu’elle ne voit pas : rendre les pratiques tacites lisibles, puis absorber les exceptions, réparations et coordinations qui maintiennent l’automatisation.'
