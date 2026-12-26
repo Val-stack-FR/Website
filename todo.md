@@ -4,8 +4,8 @@
 
 ## En cours
 
-- [ ] Aperçu de l'essai n° 13 « À qui appartient le temps gagné ? » — 2026-12-25 : branche `preview/temps-gagne-essay`, texte FR repris du document relu par l'auteur, quatre figures SVG statiques (sans script ni style en ligne), deux renvois `article-ref`. 2026-12-26 : « quality time » gardé dans la version FR ; traduction anglaise faite (`essays/who-owns-the-time-ai-saves.md`), mêmes figures et renvois, à relire par l'auteur. Aucune fusion sans le feu vert de l'auteur.
 
+- [x] Essai n° 13 « Who Owns the Time AI Saves? » / « À qui appartient le temps gagné ? » publié en FR et EN — 2026-12-26, daté du 2026-12-27 à la demande de l'auteur (PR #50, quatre figures SVG statiques, deux renvois `article-ref`).
 - [x] Corrections factuelles FR/EN de *All the Unwritten Processes* et *Who Pays When AI Is Wrong?* — 2026-09-27 : outils radiologiques distincts ; corrélation Buçinca non établie retirée ; résultats expérimentaux et hypothèse d'ownership bornés. Branche `codex/fix-published-essay-evidence` ; sources : audits directs C-apprentissage-02 et C-apprentissage-06 dans BLOG_RECHERCHE. Rendu statique contrôlé sur les quatre routes, numéros de citations inchangés, quatre miroirs identiques octet par octet ; diff sans erreur d'espacement. Relecture manuelle ciblée FR/EN : mêmes dénominateurs et réserves, aucun problème restant identifié dans les passages modifiés. PR de revue à ouvrir, sans fusion automatique.
 
 - [x] Redéploiement Vercel final vérifié ; PR #41 conservée en brouillon pour revue utilisateur — 2026-08-23 (commit `001982a`, check Vercel en succès, aucune fusion).
